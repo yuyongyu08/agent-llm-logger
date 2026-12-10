@@ -1,0 +1,19 @@
+{
+  "name": "agent-llm-logger",
+  "version": "1.0.0",
+  "main": "dist/llm_logger.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/llm_logger.js",
+    "dev": "ts-node src/llm_logger.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "LLM API 日志记录代理，转发请求到 DeepSeek 并记录请求/响应日志",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}
